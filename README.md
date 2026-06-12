@@ -1,4 +1,4 @@
-## Hi , I'm Milan Bahrami.
+## Hi , I'm Milan.
 
 [![My Skills](https://skillicons.dev/icons?i=cpp,c,java,godot,js,mysql,git,bash,github)](https://skillicons.dev)
 
